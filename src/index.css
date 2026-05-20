@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+:root {
+	font-family: "Plus Jakarta Sans", sans-serif;
+	line-height: 1.5;
+	font-weight: 400;
+	color: #e2e8f0;
+	background:
+		radial-gradient(
+			circle at top,
+			rgba(15, 23, 42, 0.92),
+			rgba(2, 6, 23, 1) 58%
+		),
+		linear-gradient(180deg, #08111e 0%, #030712 100%);
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: 0;
+	min-width: 320px;
+	min-height: 100vh;
+	background:
+		radial-gradient(
+			circle at 20% 20%,
+			rgba(14, 165, 233, 0.16),
+			transparent 28%
+		),
+		radial-gradient(
+			circle at 80% 10%,
+			rgba(16, 185, 129, 0.14),
+			transparent 26%
+		),
+		linear-gradient(180deg, #0f172a 0%, #020617 100%);
+}
+
+button,
+input {
+	font: inherit;
+}
+
+button {
+	color: inherit;
+}
+
+a {
+	color: inherit;
+}
+
+#root {
+	min-height: 100vh;
+}
+
+::selection {
+	background: rgba(56, 189, 248, 0.28);
+	color: #f8fafc;
+}
